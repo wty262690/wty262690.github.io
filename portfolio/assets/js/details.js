@@ -4,6 +4,26 @@ const html_link=['<p><a href="','" target="_blank"><img class="icons" src="../im
 const html_person='<img class="icons" src="../image/png/icon-person.png">'
 
 const details = {
+  CONSTRUCTION_ECHOES_FROM_THE_WALL: {
+    project_title: "Construction Echoes from the Wall",
+    Capital_title: "CONSTRUCTION ECHOES FROM THE WALL",
+    Category: "MR Game",
+    Date: "2026.12",
+    Equipment: "<strong>Equipment</strong> Meta Quest 3 & Unity",
+
+    project_desc:
+      "Construction Echoes from the Wall is a mixed reality idle game that reveals a hidden miniature civilisation living alongside humans. Players are invited to share their physical space with these little creatures as they gradually build their city and carry out their daily lives.",
+
+    project_desc2:
+      "<strong>GAMEPLAY & WORLD DESIGN</strong>" +
+      "<br>" +
+      "The miniature world is dynamically generated based on the layout, dimensions, and furniture of the player's physical environment, creating a unique settlement in every room. Players can observe, touch, and pick up the creatures, influencing their emotional states through interaction. The experience invites players to reflect on the relationship between virtual and physical worlds, how we come to believe in virtual life, and how we choose to coexist with it.",
+
+    project_desc3:
+      "<strong>TECHNICAL DEVELOPMENT & VISUAL DESIGN</strong>" +
+      "<br>" +
+      "Developed in Unity for Meta Quest 3, the project integrates MRUK scene understanding, runtime NavMesh generation, dynamic NavLinks, procedural ladder generation, hand tracking, and real-time object detection. An autonomous creature behaviour system manages individual needs, emotional states, and construction activities. Custom shaders combining gradient shading, layered outlines, and noise-based dissolve effects establish the distinctive visual identity of the miniature world.",
+  },
   THE_PUPPET: {
     project_title: "The Puppet",
     Capital_title: "THE PUPPET",
@@ -129,6 +149,9 @@ const details = {
   },
 };
 const images = {
+  CONSTRUCTION_ECHOES_FROM_THE_WALL: [
+    "../image/work/VR/wall/cover.png",
+  ],
   THE_PUPPET: [
     "../image/work/game/puppet/poster.png",
     "../image/work/game/puppet/rooms.png",
@@ -193,6 +216,11 @@ const images = {
   ],
 }
 const links = {
+  CONSTRUCTION_ECHOES_FROM_THE_WALL: [
+    {   icon: 24,
+        text: "WalkThrough",
+        link: "https://youtu.be/YBKviEVeEdM"},
+  ],
   THE_PUPPET: [
     {   icon: 24,
         text: "Trailer",
