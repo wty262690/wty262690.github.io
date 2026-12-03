@@ -152,7 +152,7 @@ const images = {
   CONSTRUCTION_ECHOES_FROM_THE_WALL: [
     "../image/work/VR/wall/cover.png",
     "../image/work/VR/wall/0.png",
-    "../image/work/VR/wall/1.png",
+    "../image/work/VR/wall/1.jpeg",
   ],
   THE_PUPPET: [
     "../image/work/game/puppet/poster.png",
