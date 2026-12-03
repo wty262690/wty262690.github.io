@@ -151,6 +151,8 @@ const details = {
 const images = {
   CONSTRUCTION_ECHOES_FROM_THE_WALL: [
     "../image/work/VR/wall/cover.png",
+    "../image/work/VR/wall/0.png",
+    "../image/work/VR/wall/1.png",
   ],
   THE_PUPPET: [
     "../image/work/game/puppet/poster.png",
@@ -220,6 +222,9 @@ const links = {
     {   icon: 24,
         text: "WalkThrough",
         link: "https://youtu.be/YBKviEVeEdM"},
+    {   icon: 24,
+        text: "Trailer",
+        link: "https://youtu.be/jz-J4dM6Zgc"},
   ],
   THE_PUPPET: [
     {   icon: 24,
